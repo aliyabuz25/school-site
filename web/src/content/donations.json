@@ -1,0 +1,51 @@
+[
+ {
+  "id": "seans",
+  "kind": "qty",
+  "amount": 40,
+  "qtys": [
+   1,
+   4,
+   8
+  ],
+  "unit": "seans",
+  "title": "Fərdi seans təqaüdü",
+  "desc": "Bir uşağın ABA, loqoped və ya psixoloq seansının haqqını ödəyin."
+ },
+ {
+  "id": "ay",
+  "kind": "fixed",
+  "amount": 700,
+  "title": "Bir aylıq proqram",
+  "desc": "Bir uşağın qısa proqramının bir aylıq haqqı."
+ },
+ {
+  "id": "il",
+  "kind": "fixed",
+  "amount": 8400,
+  "featured": true,
+  "title": "Bir uşağın illik təhsil haqqı",
+  "desc": "Bir uşağın bütün il ərzində qısa proqrama gəlməsini təmin edin."
+ },
+ {
+  "id": "diaq",
+  "kind": "fixed",
+  "amount": 60,
+  "title": "Diaqnostika təqaüdü",
+  "desc": "İmkanı az ailənin uşağı üçün ilkin qiymətləndirmə."
+ },
+ {
+  "id": "sensor",
+  "kind": "free",
+  "amount": 50,
+  "title": "Sensor otaq və materiallar",
+  "desc": "Sensor avadanlıq, kitab, oyun və tədris materialları."
+ },
+ {
+  "id": "fond",
+  "kind": "free",
+  "amount": 20,
+  "title": "Ümumi fond",
+  "desc": "Ən çox ehtiyac olan yerə yönəldirik."
+ }
+]

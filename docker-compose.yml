@@ -1,0 +1,35 @@
+services:
+  school:
+    container_name: school
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SITE_URL: "https://school.octotech.az"
+    image: school:latest
+    pull_policy: build
+    restart: unless-stopped
+    ports:
+      - "4340:4340"
+    environment:
+      PORT: "4340"
+      NODE_ENV: "production"
+      SITE_URL: "https://school.octotech.az"
+    volumes:
+      - /datastore/school/data:/app/data
+    networks:
+      - edge
+      - octobot-net
+    labels:
+      - 'traefik.enable=true'
+      - 'traefik.docker.network=edge'
+      - 'traefik.http.routers.school.rule=Host(`school.octotech.az`)'
+      - 'traefik.http.routers.school.entrypoints=web,websecure'
+      - 'traefik.http.routers.school.tls=true'
+      - 'traefik.http.services.school.loadbalancer.server.port=4340'
+
+networks:
+  edge:
+    external: true
+  octobot-net:
+    external: true

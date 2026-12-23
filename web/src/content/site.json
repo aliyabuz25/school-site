@@ -1,0 +1,792 @@
+{
+ "services": [
+  {
+   "id": "aba",
+   "title": "ABA terapiya",
+   "short": "Ünsiyyət və gündəlik bacarıqlar, kiçik addımlarla.",
+   "intro": "Tətbiqi davranış analizi (ABA) yeni bacarıqları kiçik addımlara bölərək öyrədir və hər addımda irəliləyişi ölçür.",
+   "builds": [
+    "Ünsiyyət və istəyini ifadə etmək",
+    "Təlimatlara əməl etmək",
+    "Özünəxidmət bacarıqları",
+    "Çətin davranışların azalması",
+    "Diqqət və oturub işləmək"
+   ],
+   "buildsTitle": "Nəyi inkişaf etdirir",
+   "who": [
+    "Autizm spektrində olan uşaqlar",
+    "Danışığı və ya ünsiyyəti gecikən uşaqlar",
+    "Çətin davranışları olan uşaqlar",
+    "Gündəlik bacarıqlarda çətinlik çəkən uşaqlar"
+   ],
+   "faq": [
+    [
+     "ABA uşağı “robot” kimi öyrədirmi?",
+     "Xeyr. Biz oyun və uşağın maraqları üzərindən işləyirik, məqsəd bacarığın gündəlik həyatda istifadəsidir."
+    ],
+    [
+     "İrəliləyiş necə ölçülür?",
+     "Hər məqsəd üzrə məlumat toplanır, nəticələri platformada görürsünüz və müntəzəm görüşlərdə müzakirə edirik."
+    ]
+   ],
+   "focus": "Bacarıq və davranış, ölçülən addımlarla",
+   "tag": "Davranış",
+   "color": "#2f9be0",
+   "methods": [
+    "vbmapp"
+   ]
+  },
+  {
+   "id": "nitq",
+   "title": "Nitq terapiyası",
+   "short": "Danışıq, tələffüz və nitqi anlama.",
+   "intro": "Loqoped uşağın nitqi anlamasını, danışığını və ünsiyyət istəyini inkişaf etdirir. Danışmayan uşaqlar üçün alternativ ünsiyyət yolları da öyrədilir.",
+   "builds": [
+    "Nitqi anlama",
+    "Söz ehtiyatı və cümlə qurma",
+    "Səslərin düzgün tələffüzü",
+    "Dialoq və növbə ilə danışmaq",
+    "Şəkillərlə alternativ ünsiyyət"
+   ],
+   "buildsTitle": "Nəyi inkişaf etdirir",
+   "who": [
+    "Gec danışmağa başlayan uşaqlar",
+    "Danışmayan uşaqlar",
+    "Tələffüzündə çətinlik olan uşaqlar",
+    "Autizm spektrində olan uşaqlar"
+   ],
+   "faq": [
+    [
+     "Uşağım heç danışmır, nədən başlayırsınız?",
+     "Əvvəlcə anlama və ünsiyyət istəyi üzərində işləyirik. Lazım olsa, şəkilli kartlarla ünsiyyət öyrədilir."
+    ],
+    [
+     "Evdə nə edə bilərəm?",
+     "Loqoped hər həftə evdə oynamaq üçün sadə tapşırıqlar verir."
+    ]
+   ],
+   "focus": "Danışıq, anlama və ünsiyyət",
+   "tag": "Nitq",
+   "color": "#f06292",
+   "methods": [
+    "vbmapp"
+   ]
+  },
+  {
+   "id": "erqo",
+   "title": "Erqoterapiya",
+   "short": "İncə motorika, özünəxidmət və gündəlik müstəqillik.",
+   "intro": "Erqoterapevt uşağa gündəlik həyatda lazım olan işləri müstəqil görməyi öyrədir: geyinmək, qaşıqla yemək, qələm tutmaq, oyuncaqla oynamaq.",
+   "builds": [
+    "İncə motorika və əl hərəkətləri",
+    "Geyinmək və yemək",
+    "Qələm tutmaq, kəsmək, rəngləmək",
+    "Bədən koordinasiyası",
+    "Oyun bacarıqları"
+   ],
+   "buildsTitle": "Nəyi inkişaf etdirir",
+   "who": [
+    "Özünəxidmətdə çətinlik çəkən uşaqlar",
+    "Motor inkişafı gecikən uşaqlar",
+    "Məktəbə hazırlaşan uşaqlar",
+    "Autizm və DEHB olan uşaqlar"
+   ],
+   "faq": [
+    [
+     "Erqoterapiya ilə fizioterapiya eynidirmi?",
+     "Xeyr. Erqoterapiya gündəlik işlərə və müstəqilliyə yönəlib, məqsəd uşağın evdə və məktəbdə öz işini görməsidir."
+    ],
+    [
+     "Nəticəni nə vaxt görəcəm?",
+     "Hər uşaq fərqlidir. Məqsədləri birlikdə qoyur və irəliləyişi müntəzəm göstəririk."
+    ]
+   ],
+   "focus": "Əl bacarıqları və gündəlik müstəqillik",
+   "tag": "Müstəqillik",
+   "color": "#43a047",
+   "methods": [
+    "floortime"
+   ]
+  },
+  {
+   "id": "sensor",
+   "title": "Sensor inteqrasiya terapiyası",
+   "short": "Səsə, toxunuşa və hərəkətə uyğunlaşma.",
+   "intro": "Bəzi uşaqlar səsə, işığa, toxunuşa və hərəkətə çox həssas olur və ya əksinə, az hiss edir. Sensor otaqda oyun vasitəsilə beynin bu siqnalları daha yaxşı emal etməsinə kömək edirik.",
+   "builds": [
+    "Sakitləşmə və özünü tənzimləmə",
+    "Bədən hissi və tarazlıq",
+    "Diqqət və oturub işləmək",
+    "Yeni mühitə uyğunlaşma",
+    "Toxunuşa və səsə dözüm"
+   ],
+   "buildsTitle": "Nəyi inkişaf etdirir",
+   "who": [
+    "Səs-küydən narahat olan uşaqlar",
+    "Daim hərəkətdə olan uşaqlar",
+    "Toxunuşdan qaçan uşaqlar",
+    "Autizm spektrində olan uşaqlar"
+   ],
+   "faq": [
+    [
+     "Sensor çətinlik olduğunu necə bilim?",
+     "Uşaq səsdən qulaqlarını tutursa, bəzi paltarları geyinmirsə və ya daim fırlanırsa, qiymətləndirməyə gəlin."
+    ],
+    [
+     "Məşğələlər kimlə keçir?",
+     "Sensor məşğələlər həmişə mütəxəssis nəzarəti ilə keçirilir."
+    ]
+   ],
+   "focus": "Sensor tənzimləmə və bədən hissi",
+   "tag": "Sensor",
+   "color": "#ab47bc",
+   "methods": [
+    "floortime"
+   ]
+  },
+  {
+   "id": "psixo",
+   "title": "Psixoloji dəstək",
+   "short": "Emosiyalar, diqqət və oyun bacarıqları.",
+   "intro": "Psixoloq uşağın emosiyalarını tanımasına və idarə etməsinə, diqqətini toplamasına kömək edir. Valideynlərlə də ayrıca məsləhət görüşləri keçirir.",
+   "builds": [
+    "Emosiyaları tanımaq və adlandırmaq",
+    "Özünü sakitləşdirmək",
+    "Diqqət və yaddaş",
+    "Oyun və təxəyyül",
+    "Özünəinam"
+   ],
+   "buildsTitle": "Nəyi inkişaf etdirir",
+   "who": [
+    "Tez əsəbiləşən uşaqlar",
+    "Diqqəti dağınıq uşaqlar",
+    "Qorxu və narahatlıq yaşayan uşaqlar",
+    "Dəstəyə ehtiyacı olan valideynlər"
+   ],
+   "faq": [
+    [
+     "Valideynlər üçün də görüş var?",
+     "Bəli. Psixoloqumuzla ayrıca valideyn məsləhəti üçün görüş təyin edə bilərsiniz."
+    ],
+    [
+     "Psixoloji qiymətləndirmə nə verir?",
+     "Uşağın emosional vəziyyəti, diqqəti və sosial bacarıqları barədə rəy və tövsiyələr alırsınız."
+    ]
+   ],
+   "focus": "Emosiyalar, diqqət və ailə dəstəyi",
+   "tag": "Emosional",
+   "color": "#f5a623",
+   "methods": [
+    "floortime"
+   ]
+  },
+  {
+   "id": "qrup",
+   "title": "Qrup terapiyası",
+   "short": "Yaşıdlarla oyun və sosial bacarıqlar.",
+   "intro": "Kiçik qruplarda uşaqlar fərdi seanslarda öyrəndiklərini yaşıdları ilə tətbiq edir: növbə gözləmək, paylaşmaq, birlikdə oynamaq.",
+   "builds": [
+    "Növbə gözləmək və paylaşmaq",
+    "Yaşıdlarla birgə oyun",
+    "Qrupda təlimatı dinləmək",
+    "Dostluq qurmaq",
+    "Duyğuları ifadə etmək"
+   ],
+   "buildsTitle": "Nəyi inkişaf etdirir",
+   "who": [
+    "Yaşıdları ilə ünsiyyətdə çətinlik çəkən uşaqlar",
+    "Bağçaya və ya məktəbə uyğunlaşan uşaqlar",
+    "Fərdi seanslardan sonra növbəti mərhələyə keçən uşaqlar"
+   ],
+   "faq": [
+    [
+     "Qrupda neçə uşaq olur?",
+     "Qruplar kiçik saxlanılır ki, hər uşağa diqqət çatsın."
+    ],
+    [
+     "Uşağım qrupa hazırdırmı?",
+     "Bunu qiymətləndirmədən sonra mütəxəssislər tövsiyə edir."
+    ]
+   ],
+   "focus": "Yaşıdlarla sosial bacarıqlar",
+   "tag": "Sosial",
+   "color": "#26a69a",
+   "methods": [
+    "floortime"
+   ]
+  },
+  {
+   "id": "mekteb",
+   "title": "Məktəbə hazırlıq",
+   "short": "Sinifdə oturmaq, diqqət və ilk akademik bacarıqlar.",
+   "intro": "Proqram uşağı məktəb mühitinə hazırlayır: masa arxasında işləmək, müəllimi dinləmək, tapşırığı sona çatdırmaq və ilk hərf-rəqəm bacarıqları.",
+   "builds": [
+    "Masa arxasında işləmək",
+    "Müəllimi dinləmək",
+    "Tapşırığı sona çatdırmaq",
+    "Hərflər və rəqəmlər",
+    "Məktəb gününün rejiminə alışmaq"
+   ],
+   "buildsTitle": "Nəyi inkişaf etdirir",
+   "who": [
+    "Məktəbə 1–2 il qalan uşaqlar",
+    "İnklüziv məktəbə hazırlaşan uşaqlar",
+    "Diqqəti və oturuşu zəif olan uşaqlar"
+   ],
+   "faq": [
+    [
+     "Hansı yaşda başlamaq olar?",
+     "Bunu uşağın inkişaf səviyyəsinə görə qiymətləndirmədən sonra müəyyən edirik."
+    ],
+    [
+     "Uşağım adi məktəbə gedə biləcəkmi?",
+     "Hər uşaq fərqlidir. Məqsədimiz uşağı ona uyğun məktəb mühitinə maksimum hazır etməkdir."
+    ]
+   ],
+   "focus": "Sinif mühitinə hazırlıq",
+   "tag": "Təhsil",
+   "color": "#5c6bc0",
+   "methods": [
+    "vbmapp"
+   ]
+  },
+  {
+   "id": "diaq",
+   "title": "Diaqnostika və qiymətləndirmə",
+   "short": "Uşağınızı yaxşı tanıyaq ki, düzgün plan quraq.",
+   "intro": "Hər iş qiymətləndirmə ilə başlayır. İlkin qiymətləndirmə, ABA, nitq və psixoloji qiymətləndirmə uşağın güclü tərəflərini və ehtiyaclarını göstərir.",
+   "builds": [
+    "İlkin qiymətləndirmə",
+    "ABA qiymətləndirməsi",
+    "Nitq diaqnostikası",
+    "Psixoloji qiymətləndirmə",
+    "Yazılı rəy və tövsiyələr"
+   ],
+   "buildsTitle": "Qiymətləndirmə növləri",
+   "who": [
+    "Diaqnozu olan və ya olmayan uşaqlar",
+    "İnkişafla bağlı narahatlığı olan valideynlər",
+    "Proqrama başlamazdan əvvəl hər uşaq"
+   ],
+   "faq": [
+    [
+     "Diaqnozu olmayan uşağı qəbul edirsinizmi?",
+     "Bəli. Narahatlığınız varsa, ilkin qiymətləndirməyə gəlin."
+    ],
+    [
+     "Nəticəni necə alıram?",
+     "Mütəxəssis nəticələri sizinlə ətraflı müzakirə edir və yazılı rəy verir."
+    ]
+   ],
+   "focus": "Başlanğıc nöqtəsi və plan",
+   "tag": "Qiymətləndirmə",
+   "color": "#ef6c57",
+   "methods": [
+    "vbmapp"
+   ]
+  }
+ ],
+ "methods": [
+  {
+   "id": "floortime",
+   "title": "DIR/Floortime",
+   "sub": "Oyun və emosional bağ üzərində qurulan yanaşma",
+   "intro": "DIR/Floortime uşağın maraqlarına və emosional bağlılığa əsaslanan oyun yanaşmasıdır. Mütəxəssis və valideyn uşağın oyununa qoşulur və onu ünsiyyətə, düşünməyə və problem həll etməyə doğru addım-addım aparır.",
+   "principlesTitle": "Əsas prinsiplər",
+   "principles": [
+    "Uşağın maraqlarını izləmək",
+    "Emosional bağ qurmaq",
+    "Ünsiyyət dairələrini genişləndirmək",
+    "Fərdi sensor xüsusiyyətləri nəzərə almaq",
+    "Valideyni prosesə cəlb etmək"
+   ],
+   "who": [
+    "Ünsiyyətə maraq göstərməyən uşaqlar",
+    "Oyun bacarıqları zəif olan uşaqlar",
+    "Autizm spektrində olan uşaqlar",
+    "Emosiyalarını idarə etməkdə çətinlik çəkən uşaqlar"
+   ],
+   "steps": [
+    [
+     "Uşağı tanımaq",
+     "Maraqları, sensor xüsusiyyətləri və inkişaf mərhələsi öyrənilir."
+    ],
+    [
+     "Oyuna qoşulmaq",
+     "Mütəxəssis uşağın seçdiyi oyuna qoşulur və əlaqə qurur."
+    ],
+    [
+     "Dairələri genişləndirmək",
+     "Hər oyunda bir az daha uzun ünsiyyət və yeni ideyalar."
+    ],
+    [
+     "Valideynlə evdə",
+     "Valideyn evdə gündəlik Floortime üçün tövsiyələr alır."
+    ]
+   ],
+   "used": [
+    "psixo",
+    "qrup",
+    "sensor"
+   ],
+   "faq": [
+    [
+     "Floortime ABA-nı əvəz edir?",
+     "Xeyr. Uşağın ehtiyacına görə metodları birləşdiririk. Fərdi planda hansının nə vaxt işlədiləcəyi göstərilir."
+    ],
+    [
+     "Evdə Floortime edə bilərəmmi?",
+     "Bəli. Mütəxəssisimiz evdə gündəlik oyun üçün sadə tövsiyələr verir."
+    ]
+   ],
+   "color": "#f5a623"
+  },
+  {
+   "id": "vbmapp",
+   "title": "VB-MAPP",
+   "sub": "Dil və öyrənmə bacarıqlarının qiymətləndirilməsi",
+   "intro": "VB-MAPP (Verbal Behavior Milestones Assessment and Placement Program) uşağın dil, ünsiyyət və öyrənmə bacarıqlarını mərhələlərlə qiymətləndirən alətdir. Nəticələr fərdi planın məqsədlərini müəyyən edir.",
+   "principlesTitle": "Nəyi qiymətləndirir",
+   "principles": [
+    "İstək bildirmək",
+    "Əşyaları adlandırmaq",
+    "Dinləyib anlamaq",
+    "Təqlid",
+    "Sosial oyun və ünsiyyət",
+    "Öyrənməyə mane olan amillər"
+   ],
+   "who": [
+    "Danışığı gecikən uşaqlar",
+    "Autizm spektrində olan uşaqlar",
+    "ABA proqramına başlayan uşaqlar",
+    "Məktəbə hazırlığı qiymətləndirilən uşaqlar"
+   ],
+   "steps": [
+    [
+     "Qiymətləndirmə",
+     "Mütəxəssis oyun və tapşırıqlarla bacarıqları yoxlayır."
+    ],
+    [
+     "Nəticə xəritəsi",
+     "Hər sahə üzrə uşağın səviyyəsi xəritədə göstərilir."
+    ],
+    [
+     "Məqsədlər",
+     "Nəticəyə görə fərdi planın məqsədləri qoyulur."
+    ],
+    [
+     "Təkrar qiymətləndirmə",
+     "İrəliləyişi görmək üçün müəyyən aralıqlarla təkrarlanır."
+    ]
+   ],
+   "used": [
+    "aba",
+    "nitq",
+    "diaq",
+    "mekteb"
+   ],
+   "faq": [
+    [
+     "Nəticəni necə görəcəm?",
+     "Mütəxəssis nəticə xəritəsini sizinlə izah edir, məqsədlər fərdi plana daxil edilir."
+    ],
+    [
+     "Təkrar qiymətləndirmə olurmu?",
+     "Bəli. İrəliləyişi görmək üçün qiymətləndirmə müəyyən aralıqlarla təkrarlanır."
+    ]
+   ],
+   "color": "#2f9be0"
+  }
+ ],
+ "steps": [
+  [
+   "Qiymətləndirmə",
+   "Uşağın bacarıqları və ehtiyacları öyrənilir."
+  ],
+  [
+   "Fərdi məqsədlər",
+   "Valideynlə birlikdə ölçülə bilən məqsədlər qoyulur."
+  ],
+  [
+   "Müntəzəm seanslar",
+   "Seanslar plan üzrə keçirilir və hər biri qeydə alınır."
+  ],
+  [
+   "Nəticə və yeniləmə",
+   "İrəliləyiş sizinlə müzakirə olunur, plan yenilənir."
+  ]
+ ],
+ "session": [
+  [
+   "Salamlaşma",
+   "Uşaq otağa və mütəxəssisə alışır, sakit başlanğıc."
+  ],
+  [
+   "Əsas məşğələ",
+   "Fərdi plandakı məqsədlər üzrə oyun və tapşırıqlar."
+  ],
+  [
+   "Hərəkət fasiləsi",
+   "Qısa sensor və ya hərəkət fasiləsi."
+  ],
+  [
+   "Bacarığı möhkəmləndirmək",
+   "Öyrənilən bacarıq yeni oyunda təkrarlanır."
+  ],
+  [
+   "Valideynə məlumat",
+   "Seansın qısa xülasəsi platformaya yazılır."
+  ]
+ ],
+ "tips": [
+  [
+   "Müntəzəmlik",
+   "Seanslara müntəzəm gəlmək nəticəni sürətləndirir."
+  ],
+  [
+   "Evdə təkrar",
+   "Gündə bir neçə dəqiqəlik oyun tapşırığı kifayətdir."
+  ],
+  [
+   "Kiçik uğurlar",
+   "Hər kiçik addımı qeyd edin və uşağı tərifləyin."
+  ]
+ ],
+ "benefits": [
+  [
+   "Fərdi inkişaf planı",
+   "Hər uşağa öz məqsədləri, müntəzəm ölçmə."
+  ],
+  [
+   "Fərdi seanslar",
+   "ABA, loqoped və psixoloq fərdi plan üzrə."
+  ],
+  [
+   "Kiçik qruplar",
+   "Yaşıdlarla oyun və sosial bacarıqlar."
+  ],
+  [
+   "Yemək və istirahət",
+   "Allergiyaları nəzərə alan menyu, sakit vaxt."
+  ],
+  [
+   "Tibbi nəzarət",
+   "Tibb işçisi gün boyu yanında, prosedurlar nəzarətdə."
+  ],
+  [
+   "Valideyn platforması",
+   "Uşağınızın gününü telefonunuzdan izləyirsiniz."
+  ]
+ ],
+ "platform": [
+  [
+   "Canlı lent",
+   "Gəliş, dərs, yemək, yuxu: gün ərzində qeydlər."
+  ],
+  [
+   "Dərman və sağlamlıq",
+   "Verilən dərmanlar və tibbi qeydlər."
+  ],
+  [
+   "Gündəlik xülasə",
+   "Hər axşam günün qısa hesabatı."
+  ],
+  [
+   "İrəliləyiş",
+   "Fərdi plan üzrə məqsədlər və nəticələr."
+  ],
+  [
+   "Mesajlar",
+   "Mütəxəssislərə birbaşa yazırsınız."
+  ]
+ ],
+ "trust": [
+  [
+   "Gəliş və gediş bildirişi",
+   "Uşağınızın mərkəzə çatdığını dərhal bilirsiniz."
+  ],
+  [
+   "Gün ərzində qeydlər",
+   "Dərs, yemək, yuxu və dərman qeydləri."
+  ],
+  [
+   "Gündəlik xülasə",
+   "Hər axşam günün qısa hesabatı."
+  ],
+  [
+   "Təhlükəsiz təhvil",
+   "Uşaq yalnız sizin icazə verdiyiniz şəxsə təhvil verilir."
+  ]
+ ],
+ "promises": [
+  [
+   "Təhlükəsiz təhvil",
+   "Uşaq yalnız sizin icazə verdiyiniz şəxsə təhvil verilir."
+  ],
+  [
+   "Tibbi nəzarət",
+   "Tibb işçisi gün boyu yanında, prosedurlar nəzarətdə."
+  ],
+  [
+   "Allergiya və dərman",
+   "Hər uşağın allergiyası və dərmanı qeydə alınır."
+  ],
+  [
+   "Kiçik qruplar",
+   "Hər uşağa diqqət çatır."
+  ],
+  [
+   "Hadisə bildirişi",
+   "Hər hansı hadisə barədə dərhal xəbər alırsınız."
+  ],
+  [
+   "Məxfilik",
+   "Uşağınızın məlumatını yalnız siz və komanda görür."
+  ]
+ ],
+ "day": [
+  [
+   "08:30",
+   "Qarşılama",
+   "Müəllim uşağı qapıda qarşılayır, tibb işçisi əhvalını yoxlayır.",
+   "Gəliş bildirişi"
+  ],
+  [
+   "09:00",
+   "Səhər dairəsi",
+   "Vizual cədvəllə günün planı ilə tanışlıq.",
+   ""
+  ],
+  [
+   "09:30",
+   "Səhər yeməyi",
+   "Allergiyalar nəzərə alınan menyu.",
+   "Yemək qeydi"
+  ],
+  [
+   "10:00",
+   "Qrup dərsi",
+   "Nitq, idrak və sosial bacarıqlar üzrə məşğələ.",
+   ""
+  ],
+  [
+   "11:00",
+   "Fərdi seanslar",
+   "ABA, loqoped və ya psixoloq fərdi plan üzrə.",
+   "Seans qeydi"
+  ],
+  [
+   "12:00",
+   "Sensor fasilə",
+   "Sensor otaqda sakitləşmə və hərəkət.",
+   ""
+  ],
+  [
+   "12:30",
+   "Nahar",
+   "Birgə nahar, özünəxidmət bacarıqları.",
+   "Yemək qeydi"
+  ],
+  [
+   "13:30",
+   "İstirahət",
+   "Yuxu və ya sakit vaxt.",
+   "Yuxu qeydi"
+  ],
+  [
+   "15:00",
+   "Oyun və sosial bacarıqlar",
+   "Yaşıdlarla oyun, növbə gözləmə, paylaşma.",
+   ""
+  ],
+  [
+   "16:00",
+   "Yaradıcılıq",
+   "Rəsm, musiqi və əl işləri.",
+   ""
+  ],
+  [
+   "17:00",
+   "Günün xülasəsi",
+   "Müəllim günü yekunlaşdırır, uşaq evə yola salınır.",
+   "Gündəlik hesabat"
+  ]
+ ],
+ "feed": [
+  [
+   "08:35",
+   "Mərkəzə gəldi"
+  ],
+  [
+   "08:40",
+   "Sağlamlıq yoxlaması: hər şey qaydasındadır"
+  ],
+  [
+   "11:00",
+   "Loqoped seansı keçirildi"
+  ],
+  [
+   "12:40",
+   "Nahar: yaxşı yedi"
+  ],
+  [
+   "13:00",
+   "Dərman verildi"
+  ],
+  [
+   "17:00",
+   "Günün xülasəsi hazırdır"
+  ]
+ ],
+ "faq": [
+  [
+   "Uşağımı gün ərzində izləyə bilərəmmi?",
+   "Bəli. Valideyn platformasında gəliş, dərslər, yemək, dərman və günün xülasəsi görünür."
+  ],
+  [
+   "Diaqnozu olmayan uşağı qəbul edirsinizmi?",
+   "Bəli. Narahatlığınız varsa, ilkin qiymətləndirməyə gəlin."
+  ],
+  [
+   "Uşağım danışmır. Kömək edə bilərsinizmi?",
+   "Bəli. Loqoped və ABA terapevt birlikdə işləyir, şəkillərlə ünsiyyət də öyrədilir."
+  ],
+  [
+   "Hansı sənədlər lazımdır?",
+   "Doğum şəhadətnaməsi, tibbi arayış və varsa həkim rəyləri. Dəqiq siyahını müraciətdən sonra göndəririk."
+  ],
+  [
+   "Nəqliyyat varmı?",
+   "Bəli. Ünvanınızı müraciət zamanı dəqiqləşdiririk."
+  ]
+ ],
+ "extraFaq": [
+  [
+   "Nə qədər tez başlamaq olar?",
+   "Müraciətdən sonra ilk qiymətləndirmə üçün sizə uyğun vaxt təklif edirik."
+  ],
+  [
+   "Uşağımı gün ərzində izləyə bilərəmmi?",
+   "Bəli. Valideyn platformasında gəliş, dərslər, yemək, dərman və günün xülasəsi görünür."
+  ],
+  [
+   "Seanslar hansı dildə keçirilir?",
+   "Bunu müraciət zamanı dəqiqləşdiririk."
+  ]
+ ],
+ "letter": [
+  {
+   "kind": "p",
+   "text": "Biz hər bir uşağın özünəməxsus bacarıqlara, ehtiyaclara və inkişaf tempinə sahib olduğuna inanırıq. Məqsədimiz autizm spektrində olan və fərqli inkişaf ehtiyacları yaşayan uşaqlar üçün təhlükəsiz, qayğıkeş, inklüziv və peşəkar inkişaf mühiti yaratmaqdır."
+  },
+  {
+   "kind": "p",
+   "text": "Inclo School olaraq təhsil, fərdi inkişaf və sosial adaptasiyanı bir-birini tamamlayan proseslər kimi görürük. Uşaqların ünsiyyət, sosial, emosional, koqnitiv və gündəlik həyat bacarıqlarının inkişafını dəstəkləmək üçün fərdi yanaşmaya, mütəxəssislərarası əməkdaşlığa və müasir pedaqoji metodlara üstünlük veririk."
+  },
+  {
+   "kind": "quote",
+   "text": "Bizim üçün uğur yalnız böyük nailiyyətlərlə ölçülmür. İlk dəfə qurulan ünsiyyət, müstəqil atılan kiçik bir addım, qazanılan yeni bacarıq və özünəinamın artması da böyük dəyər daşıyır."
+  },
+  {
+   "kind": "p",
+   "text": "Valideynləri bu inkişaf yolunun ayrılmaz tərəfdaşı hesab edirik. Şəffaf ünsiyyət, qarşılıqlı etimad və davamlı əməkdaşlıq prinsipləri əsasında hər bir uşağın ehtiyaclarına uyğun inkişaf yolunu birlikdə formalaşdırmağı hədəfləyirik."
+  }
+ ],
+ "rooms": [
+  [
+   "Sensor otaq",
+   "Səs, işıq və hərəkət üçün təhlükəsiz sensor avadanlıq."
+  ],
+  [
+   "Terapiya otağı",
+   "Fərdi seanslar üçün sakit, diqqəti yayındırmayan otaqlar."
+  ],
+  [
+   "Qrup otağı",
+   "Kiçik qruplar üçün aydın zonalara bölünmüş otaq."
+  ],
+  [
+   "Oyun sahəsi",
+   "Hərəkət və birgə oyun üçün sahə."
+  ],
+  [
+   "Yemək zalı",
+   "Allergiyaları nəzərə alan menyu ilə birgə yemək."
+  ],
+  [
+   "Tibb otağı",
+   "Gün ərzində tibbi nəzarət və prosedurlar üçün."
+  ]
+ ],
+ "galleryCaptions": [
+  "Sensor otaq",
+  "Terapiya otağı",
+  "Qrup otağı",
+  "Oyun sahəsi",
+  "Yemək zalı",
+  "Tədbirlər",
+  "Yaradıcılıq",
+  "Komandamız dərsdə",
+  "Tibb otağı"
+ ],
+ "roles": [
+  "Direktor",
+  "ABA terapevt",
+  "Loqoped",
+  "Erqoterapevt",
+  "Psixoloq",
+  "Tibb işçisi"
+ ],
+ "donate": {
+  "steps": [
+   [
+    "İanə edirsiniz",
+    "Təyinatı seçir, e-poçtunuzu yazırsınız."
+   ],
+   [
+    "Qəbz alırsınız",
+    "Ödəniş daxil olanda e-poçtunuza qəbz gəlir."
+   ],
+   [
+    "Pul təyinatına gedir",
+    "Seçdiyiniz seans, proqram və ya material ödənilir."
+   ],
+   [
+    "Hesabat alırsınız",
+    "Nəyə xərcləndiyini sənədlə göndəririk. Uşağın adı gizli qalır."
+   ]
+  ],
+  "other": [
+   [
+    "Əşya bağışlayın",
+    "Yeni və ya təmiz oyuncaq, kitab, rəsm ləvazimatı."
+   ],
+   [
+    "Könüllü olun",
+    "Tədbirlərdə və gündəlik işlərdə bizə kömək edin."
+   ],
+   [
+    "Paylaşın",
+    "Bizi dostlarınıza və sosial şəbəkələrdə tanıdın."
+   ]
+  ],
+  "faq": [
+   [
+    "İanəm hansı uşağa gedir?",
+    "Təqaüdləri imkanı az ailələrin uşaqlarına veririk. Uşağın adı və şəxsi məlumatı paylaşılmır, amma hesabatda nəyin ödənildiyini görürsünüz."
+   ],
+   [
+    "Hesabatı nə vaxt alacam?",
+    "Qəbz ödəniş daxil olandan sonra, hesabat isə pul xərclənəndən sonra e-poçtunuza göndərilir."
+   ],
+   [
+    "Adım gizli qala bilərmi?",
+    "Bəli. Formada \"adım göstərilməsin\" seçin. E-poçtunuz yalnız qəbz və hesabat üçün istifadə olunur."
+   ],
+   [
+    "Hər ay ianə edə bilərəmmi?",
+    "Bəli. Bizə yazın, aylıq dəstək üçün sizinlə əlaqə saxlayaq."
+   ]
+  ]
+ }
+}
