@@ -2,16 +2,17 @@ FROM node:22-bookworm-slim AS base
 ENV NEXT_TELEMETRY_DISABLED=1 NPM_CONFIG_AUDIT=false NPM_CONFIG_FUND=false NPM_CONFIG_UPDATE_NOTIFIER=false
 
 FROM base AS admin
+RUN apt-get update && apt-get install -y --no-install-recommends python3 make g++ && rm -rf /var/lib/apt/lists/*
 WORKDIR /src/admin
 COPY admin/package.json admin/package-lock.json ./
-RUN --mount=type=cache,id=school-npm-admin,target=/root/.npm npm ci --prefer-offline
+RUN --mount=type=cache,id=school-npm-admin,target=/root/.npm npm ci --no-audit --no-fund
 COPY admin/ ./
 RUN npm run build && npm prune --omit=dev
 
 FROM base AS web
 WORKDIR /src/web
 COPY web/package.json web/package-lock.json ./
-RUN --mount=type=cache,id=school-npm-web,target=/root/.npm npm ci --prefer-offline
+RUN --mount=type=cache,id=school-npm-web,target=/root/.npm npm ci --no-audit --no-fund
 COPY web/ ./
 ARG SITE_URL=https://school.octotech.az
 ENV STANDALONE=1 SITE_URL=$SITE_URL INCLO_ADMIN_URL=http://127.0.0.1:4320
